@@ -42,6 +42,7 @@ Here we put materials with general discussions.
 *  [pquery](https://github.com/Percona-QA/pquery) - stress testing MySQL
 *  [Sysbench](https://dev.mysql.com/downloads/benchmarks.html) - MySQL benchmarks
 *  [SQLsmith](https://github.com/anse1/sqlsmith) - fuzzing style tool
+*  [DurableStore](https://github.com/nazeeh111/DurableStore) - inspectable Rust embedded byte store with deterministic mid-batch crash injection and checksummed recovery verification (MIT)
 *  [Squirrel](https://github.com/s3team/Squirrel) - tool for CCS 2021 paper
 *  [mtr_to_sql.sh](https://github.com/Percona-QA/percona-qa/blob/master/mtr_to_sql.sh)@Percona-QA - a script to extract [mysql-test](https://dev.mysql.com/doc/dev/mysql-server/latest/PAGE_MYSQL_TEST_RUN.html) cases as a sql file, with engine replacement and shuffles according to your need
 
